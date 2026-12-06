@@ -5,6 +5,10 @@ description: Entry-point skill for the SenangWebs family of 26 vanilla JavaScrip
 
 # SenangWebs Skills
 
+<!-- README translations -->
+[English](README.md) | [Bahasa Melayu](README.ms.md) | [Español](README.es.md) | [简体中文](README.zh-CN.md) | [Deutsch](README.de.md) | [Français](README.fr.md) | [日本語](README.ja.md) | [Português (Brasil)](README.pt-BR.md) | [한국어](README.ko.md) | [العربية](README.ar.md) | [हिन्दी](README.hi.md)
+<!-- /README translations -->
+
 This is the main skill for all SenangWebs libraries. It does not repeat the API details. It helps you pick the right library, then sends you to that library's own `SKILLS.md`, which is the authoritative reference.
 
 ## How to use this skill
